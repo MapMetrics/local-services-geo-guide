@@ -1,0 +1,210 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Service",
+  "name": "Emergency Drain Unblocking",
+  "url": "https://example.com/services/drain-unblocking",
+  "image": "https://example.com/images/drain-service.jpg",
+  "description": "Professional emergency drain unblocking service for residential and commercial properties. We use high-pressure jetting and CCTV inspection to identify and clear blockages. Same-day service available in Amsterdam and surrounding areas.",
+  "serviceType": "PlumbingService",
+  "areaServed": {
+    "@type": "GeoShape",
+    "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": 52.3676,
+      "longitude": 4.9041
+    },
+    "geoRadius": "15km",
+    "addressCountry": "NL"
+  },
+  "areaServedList": [
+    "Amsterdam",
+    "Zaandam",
+    "Diemen",
+    "Muiderberg"
+  ],
+  "provider": {
+    "@type": "Plumber",
+    "name": "Amsterdam Emergency Plumbing Co.",
+    "url": "https://example.com",
+    "telephone": "+31 20 555 1234"
+  },
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "EUR",
+    "lowPrice": "120",
+    "highPrice": "250",
+    "offerCount": "3",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Standard Drain Unblock",
+        "description": "Chemical or manual unblocking for simple blockages",
+        "price": "120",
+        "priceCurrency": "EUR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "price": "120",
+          "pricetype": "HourlyRate",
+          "unitText": "hour"
+        },
+        "availability": "InStock",
+        "url": "https://example.com/services/drain-unblocking"
+      },
+      {
+        "@type": "Offer",
+        "name": "High-Pressure Jetting",
+        "description": "Professional high-pressure water jetting for stubborn blockages",
+        "price": "180",
+        "priceCurrency": "EUR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "basePrice": "180",
+          "price": "180",
+          "pricetype": "HourlyRate",
+          "unitText": "hour"
+        },
+        "availability": "InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "CCTV Drain Survey + Unblock",
+        "description": "Professional CCTV inspection to identify blockage cause plus high-pressure unblocking",
+        "price": "250",
+        "priceCurrency": "EUR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "basePrice": "250",
+          "price": "250",
+          "pricetype": "OnDemand"
+        },
+        "availability": "InStock"
+      }
+    ]
+  },
+  "hoursAvailable": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "09:00",
+      "closes": "14:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "00:00",
+      "closes": "23:59",
+      "openingHoursNote": "24/7 emergency service, premium rates apply"
+    }
+  ],
+  "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "https://example.com/book-service",
+    "servicePhone": "+31 20 555 1234"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "ratingCount": "89",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Maria de Vries"
+      },
+      "datePublished": "2024-03-15",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "Blocked drain at 11pm on Saturday. Called and they arrived within an hour. Professional, fast, and reasonable pricing. Would definitely call again."
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Hans Verbeek"
+      },
+      "datePublished": "2024-03-10",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "Used their CCTV survey service. Identified exactly where the root intrusion was. Clear recommendations and fair pricing. Excellent service."
+    }
+  ],
+  "serviceOutput": {
+    "@type": "Thing",
+    "description": "Cleared drain, documented survey report if applicable"
+  },
+  "termsOfService": "30-day workmanship warranty. Emergency calls outside business hours subject to 50% surcharge.",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Drain Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Preventative Drain Maintenance",
+        "price": "150",
+        "priceCurrency": "EUR",
+        "description": "Annual drain inspection and preventative cleaning"
+      },
+      {
+        "@type": "Offer",
+        "name": "Emergency Callout Fee",
+        "price": "85",
+        "priceCurrency": "EUR",
+        "description": "Callout fee for emergency service (waived if work proceeds)"
+      }
+    ]
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "service_duration_minutes_min",
+      "value": "30"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "service_duration_minutes_max",
+      "value": "120"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "average_response_time_minutes",
+      "value": "45"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "emergency_available",
+      "value": "true"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "same_day_service",
+      "value": "true"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "equipment_used",
+      "value": "High-pressure jetter, CCTV camera, manual clearing tools"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "warranty_period_days",
+      "value": "30"
+    }
+  ]
+}

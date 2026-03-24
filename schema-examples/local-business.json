@@ -1,0 +1,229 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Plumber",
+  "name": "Amsterdam Emergency Plumbing Co.",
+  "url": "https://example.com",
+  "image": "https://example.com/logo.png",
+  "description": "Amsterdam's leading 24/7 emergency plumbing service with 15+ years of experience. Specializing in burst pipes, blocked drains, water heater repairs, and commercial installations across Amsterdam and surrounding areas. Average response time 45 minutes. Licensed and insured.",
+  "slogan": "24/7 Emergency Plumbing, 45-Minute Response Time",
+  "telephone": "+31 20 555 1234",
+  "email": "info@plumbingco.nl",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Prinsengracht 123",
+    "addressLocality": "Amsterdam",
+    "addressRegion": "North Holland",
+    "postalCode": "1015 DJ",
+    "addressCountry": "NL",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 52.3676,
+      "longitude": 4.9041
+    }
+  },
+  "areaServed": {
+    "@type": "GeoShape",
+    "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": 52.3676,
+      "longitude": 4.9041
+    },
+    "geoRadius": "15km",
+    "addressCountry": "NL"
+  },
+  "areaServedList": [
+    "Amsterdam",
+    "Amsterdam-Centrum",
+    "Amsterdam-Oost",
+    "Amsterdam-West",
+    "Amsterdam-Zuid",
+    "Amsterdam-Noord",
+    "Amsterdam-Oud-West",
+    "Zaandam",
+    "Diemen",
+    "Muiderberg"
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "09:00",
+      "closes": "14:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "247",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "priceRange": "EUR 50-250",
+  "paymentAccepted": ["Cash", "CreditCard", "BankTransfer", "MobilePayment"],
+  "currenciesAccepted": "EUR",
+  "knowsLanguage": ["en", "nl", "de"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Emergency Plumbing Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Emergency Callout Fee",
+        "description": "Service call plus first 30 minutes of diagnostics and emergency repairs",
+        "price": "85",
+        "priceCurrency": "EUR",
+        "url": "https://example.com/services/emergency-callout"
+      },
+      {
+        "@type": "Offer",
+        "name": "Blocked Drain Unblocking",
+        "description": "Drainage cleaning and unblocking service, labor charged at hourly rate after initial callout",
+        "price": "120-250",
+        "priceCurrency": "EUR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "EUR",
+          "basePrice": "120",
+          "price": "120",
+          "priceType": "HourlyRate",
+          "unitText": "hour"
+        },
+        "url": "https://example.com/services/drain-unblocking"
+      },
+      {
+        "@type": "Offer",
+        "name": "Burst Pipe Emergency Repair",
+        "description": "Emergency response and repair of burst pipes, water damage mitigation",
+        "price": "150-400",
+        "priceCurrency": "EUR",
+        "url": "https://example.com/services/burst-pipe"
+      },
+      {
+        "@type": "Offer",
+        "name": "Hot Water System Installation & Repair",
+        "description": "Installation, maintenance, and emergency repair of hot water systems",
+        "price": "200-800",
+        "priceCurrency": "EUR",
+        "url": "https://example.com/services/hot-water"
+      },
+      {
+        "@type": "Offer",
+        "name": "Preventative Maintenance",
+        "description": "Annual plumbing inspection and maintenance to prevent emergencies",
+        "price": "150",
+        "priceCurrency": "EUR",
+        "url": "https://example.com/services/maintenance"
+      }
+    ]
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "service_area_radius_km",
+      "value": "15"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "average_response_time_minutes",
+      "value": "45",
+      "description": "Average response time during business hours. Emergency calls on weekends may take 60-90 minutes."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "business_established_year",
+      "value": "2008"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "team_size",
+      "value": "12"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "customer_parking_available",
+      "value": "On-street parking nearby and paid parking lots within 200m"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "nearest_public_transit",
+      "value": "Tram 1, 2, 5 and Bus 48 (200m walk from office)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "accessibility_score",
+      "value": "Wheelchair accessible entrance, accessible service van available"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "service_types_offered",
+      "value": "Emergency (24/7), Scheduled appointments, Preventative maintenance, Commercial installations"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "industries_served",
+      "value": "Residential, Commercial, Industrial"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "certifications_held",
+      "value": "KvK Registered, Insured professional liability, BGS Environmental certified"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "service_guarantees",
+      "value": "30-day workmanship warranty on all repairs, satisfaction guaranteed"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "service_exclusions",
+      "value": "Limited service in rural areas beyond 15km radius. Contact for availability."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "warranty_period_days",
+      "value": "30"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "emergency_rate_multiplier",
+      "value": "1.5x standard rate for emergency calls outside regular business hours"
+    }
+  ],
+  "sameAs": [
+    "https://www.google.com/maps/place/Amsterdam+Emergency+Plumbing+Co",
+    "https://nl.trustpilot.com/review/example.com",
+    "https://www.facebook.com/amsterdamplumbing"
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Peter van der Meer"
+  },
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "Expert Plumber Team",
+      "jobTitle": "Lead Plumber"
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Emergency Plumbing"
+      }
+    }
+  ]
+}

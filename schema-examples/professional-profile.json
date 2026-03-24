@@ -1,0 +1,228 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Person",
+  "name": "Dr. Helena Mueller",
+  "url": "https://example.com/dentists/helena-mueller",
+  "image": "https://example.com/images/helena-mueller.jpg",
+  "jobTitle": "Dentist",
+  "description": "Dr. Helena Mueller is a highly experienced dentist specializing in cosmetic dentistry, dental implants, and restorative work. With 12 years of clinical experience and extensive training in modern implant techniques, she provides personalized care to international patients in Amsterdam. Fluent in English, German, and French.",
+  "email": "helena@dentalclinic.nl",
+  "telephone": "+31 20 555 6789",
+  "worksFor": {
+    "@type": "Dentist",
+    "name": "Amsterdam Dental Clinic",
+    "url": "https://example.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Lairessestraat 45",
+      "addressLocality": "Amsterdam",
+      "addressRegion": "North Holland",
+      "postalCode": "1071 NU",
+      "addressCountry": "NL"
+    },
+    "areaServed": {
+      "@type": "GeoShape",
+      "geoMidpoint": {
+        "@type": "GeoCoordinates",
+        "latitude": 52.3523,
+        "longitude": 4.8862
+      },
+      "geoRadius": "10km"
+    }
+  },
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Degree",
+      "name": "Doctor of Dental Medicine (DMD)",
+      "dateEarned": "2012",
+      "issuingOrganization": {
+        "@type": "EducationalOrganization",
+        "name": "University of Amsterdam",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "NL"
+        }
+      },
+      "url": "https://example.com/credentials/dmd-2012"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Certification",
+      "name": "Advanced Dental Implant Specialist",
+      "dateEarned": "2016",
+      "issuingOrganization": {
+        "@type": "Organization",
+        "name": "European Dental Association",
+        "url": "https://www.eda.org"
+      },
+      "url": "https://example.com/credentials/implant-specialist-2016"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Certification",
+      "name": "Cosmetic Dentistry Certification",
+      "dateEarned": "2014",
+      "issuingOrganization": {
+        "@type": "Organization",
+        "name": "American Academy of Cosmetic Dentistry"
+      },
+      "url": "https://example.com/credentials/cosmetic-2014"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "License",
+      "name": "Professional Dental License",
+      "dateEarned": "2012",
+      "issuingOrganization": {
+        "@type": "Organization",
+        "name": "Dutch Health Authority (IGJ)"
+      }
+    }
+  ],
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Netherlands Association of Dentists",
+    "url": "https://www.nvt.nl"
+  },
+  "knowsLanguage": ["nl", "en", "de", "fr"],
+  "speaksLanguage": [
+    {
+      "@type": "Language",
+      "name": "Dutch",
+      "identifier": "nl"
+    },
+    {
+      "@type": "Language",
+      "name": "English",
+      "identifier": "en"
+    },
+    {
+      "@type": "Language",
+      "name": "German",
+      "identifier": "de"
+    },
+    {
+      "@type": "Language",
+      "name": "French",
+      "identifier": "fr"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "ratingCount": "127",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Thomas K."
+      },
+      "datePublished": "2024-03-20",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "Dr. Mueller is excellent. Professional, meticulous, and explained everything clearly. My implant looks perfect. Highly recommended."
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Sophie R."
+      },
+      "datePublished": "2024-03-18",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "First time I felt comfortable at the dentist. Dr. Mueller speaks English fluently and takes time to understand your concerns. Amazing work."
+    }
+  ],
+  "expertise": [
+    "Cosmetic Dentistry",
+    "Dental Implants",
+    "Restorative Dentistry",
+    "Teeth Whitening",
+    "Crown and Bridge Work",
+    "Smile Design"
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "years_of_experience",
+      "value": "12"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "specializations",
+      "value": "Cosmetic dentistry, implants, restorative work, international patients"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "professional_memberships",
+      "value": "Dutch Association of Dentists (NVT), European Dental Association (EDA)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "insurance_accepted",
+      "value": "Most major Dutch insurance plans, private insurance"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "appointment_availability",
+      "value": "Monday-Friday 9am-6pm, Saturday by appointment"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "consultation_type",
+      "value": "In-person only"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "emergency_availability",
+      "value": "Available for emergency cases, call clinic"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "patient_demographics",
+      "value": "International patients welcome, especially English-speaking clientele"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "payment_methods",
+      "value": "Cash, debit card, credit card, bank transfer, payment plans available"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "digital_tools",
+      "value": "3D CBCT scanning, digital smile design, intraoral camera"
+    }
+  ],
+  "award": [
+    {
+      "@type": "Award",
+      "name": "Best Cosmetic Dentist Amsterdam 2022",
+      "awarding": "Amsterdam Dental Association"
+    },
+    {
+      "@type": "Award",
+      "name": "Patient Choice Award 2023",
+      "awarding": "Dentistry Review"
+    }
+  ],
+  "sameAs": [
+    "https://www.google.com/maps/place/Amsterdam+Dental+Clinic",
+    "https://nl.trustpilot.com/review/example.com",
+    "https://www.linkedin.com/in/helena-mueller-dentist"
+  ],
+  "interactionStatistic": {
+    "@type": "InteractionCounter",
+    "interactionType": "https://schema.org/ReviewAction",
+    "userInteractionCount": "127"
+  }
+}
